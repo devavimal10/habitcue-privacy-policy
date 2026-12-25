@@ -2,8 +2,8 @@
 
 **Effective Date:** December 25, 2026  
 **App Name:** HabitCue – Habit Tracker  
-**Developer:** [DEVELOPER NAME]  
-**Contact Email:** [CONTACT EMAIL]
+**Developer:** Vimal 
+**Contact Email:**  devavimal10@gmail.com
 
 ## 1. Introduction
 
